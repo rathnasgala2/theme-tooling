@@ -6,6 +6,10 @@ All notable changes to `@rathnasgala2/theme-tooling` are documented here.
 
 ### Added
 
+- `contrast:check` measures `color-panel-muted` on `paint-panel` over every gradient
+  stop. The pair is not skippable: a translucent muted panel text fails
+  because it has no single contrast. The contract-3 fixture's muted panel
+  text is now solid white.
 - `visual:check` enforces the card inset rule (`scripts/card-inset.mjs`): a
   painted card (a background that differs from what is behind it, any visible
   border side, or a box-shadow) keeps every line of its text at least 12px

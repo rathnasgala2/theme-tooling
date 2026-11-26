@@ -37,6 +37,7 @@ const EXPECTED_PAIRS = [
   ['color-btn-text', 'paint-button'],
   ['color-btn-panel-text', 'color-btn-panel'],
   ['color-panel-text', 'paint-panel'],
+  ['color-panel-muted', 'paint-panel'],
   ['color-code-text', 'color-code-canvas'],
   ['color-syntax-comment', 'color-code-canvas'],
   ['color-syntax-function', 'color-code-canvas'],
@@ -57,9 +58,12 @@ test('scripts/contrast-pairs.json carries exactly the contract-3 text pairs at 4
     assert.equal(pair.minimum, 4.5, pair.label);
     assert.equal(
       pair.skipWhenNotPlainColor === true,
-      pair.background.startsWith('paint-') ||
-        pair.background === 'color-toc-active',
-      `${pair.label}: skipWhenNotPlainColor must be set exactly on paint and toc-active pairs`,
+      (pair.background.startsWith('paint-') ||
+        pair.background === 'color-toc-active') &&
+        // The muted panel text must itself be a plain opaque colour: a
+        // translucent value has no single contrast, so it fails, not skips.
+        pair.foreground !== 'color-panel-muted',
+      `${pair.label}: skipWhenNotPlainColor must be set exactly on paint and toc-active pairs (not the muted panel text)`,
     );
   }
 });

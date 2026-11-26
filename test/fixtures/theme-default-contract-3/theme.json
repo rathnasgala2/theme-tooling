@@ -235,8 +235,8 @@
     {
       "key": "color-panel-muted",
       "type": "color",
-      "light": "#ffffffc7",
-      "dark": "#ffffffc7"
+      "light": "#ffffff",
+      "dark": "#ffffff"
     },
     {
       "key": "color-panel-text",
@@ -653,8 +653,8 @@
     {
       "path": "tokens.css",
       "mediaType": "text/css",
-      "byteLength": "19383",
-      "sha256": "sha256:08730bbd29fef85dee5692f0c3402eadd660570dd6d30e619823543a94fad883",
+      "byteLength": "19375",
+      "sha256": "sha256:a4353c884b4e39c574731f712e8258541178cbc6ddd15328b7374aeb0679a904",
       "license": "Apache-2.0"
     },
     {
@@ -680,13 +680,13 @@
     "fixture-token-catalog-contrast"
   ],
   "browserPolicyRef": "gala-theme-css-v2-20211224",
-  "integrity": "sha256:1b5239c5761755f20c3919215e359ace17be910d2fd2a18c1ea50de267fd168d",
+  "integrity": "sha256:f651c608d6d9feb7d3a5ace97c66b1ad362208d2884b4b9feda03490507e1ce7",
   "budgets": {
     "maximumFileBytes": "32768",
     "maximumTotalBytes": "98304",
     "maximumFiles": 8
   },
   "fixtureDigest": "sha256:2ece3f048a9e8ac12f77c23a195d3be380e2f9169cd94f21655b7f53a015e63a",
-  "evidenceDigest": "sha256:d118ff3f8fbb066edf0463d351eb66762457c9d3f2a3481743b881322245b2ce",
+  "evidenceDigest": "sha256:72f9644c23f3287ec6647798c2d0d4700fe7905134a999aaaf6f6621c89b26ae",
   "stylingContractDigest": "sha256:a10fecf6d43e4392312158f15b66d55a9e2bd3c7816a0747eb2084735d336de5"
 }

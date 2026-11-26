@@ -57,6 +57,12 @@
     "skipWhenNotPlainColor": true
   },
   {
+    "label": "color-panel-muted on paint-panel",
+    "foreground": "color-panel-muted",
+    "background": "paint-panel",
+    "minimum": 4.5
+  },
+  {
     "label": "color-code-text on color-code-canvas",
     "foreground": "color-code-text",
     "background": "color-code-canvas",
