@@ -2,7 +2,6 @@ import { strict as assert } from 'node:assert';
 import path from 'node:path';
 import { test } from 'node:test';
 
-import { compositionSkip } from './helpers/composition-admitted.mjs';
 import { GENERATION_4_THEMES } from './fixtures/generation-4-themes.mjs';
 import { runCheckScript } from './helpers/run-check.mjs';
 import { readTemplateStylingContract } from './helpers/template-contract.mjs';
@@ -73,45 +72,37 @@ async function makeContract4(
 }
 
 for (const definition of GENERATION_4_THEMES) {
-  test(
-    `theme.json validates the closed generation-4 ${definition.themeId} composition`,
-    { skip: compositionSkip(definition.composition) },
-    async () => {
-      await withScratchTheme(async (scratchRoot) => {
-        const theme = await readThemeJson(scratchRoot);
-        await makeContract4(theme, definition);
-        await writeThemeJson(scratchRoot, theme);
-        const { passed, output } = await runCheckScript(
-          'check-theme-schema.mjs',
-          { env: { THEME_ROOT: scratchRoot } },
-        );
-        assert.ok(passed, output);
-      });
-    },
-  );
+  test(`theme.json validates the closed generation-4 ${definition.themeId} composition`, async () => {
+    await withScratchTheme(async (scratchRoot) => {
+      const theme = await readThemeJson(scratchRoot);
+      await makeContract4(theme, definition);
+      await writeThemeJson(scratchRoot, theme);
+      const { passed, output } = await runCheckScript(
+        'check-theme-schema.mjs',
+        { env: { THEME_ROOT: scratchRoot } },
+      );
+      assert.ok(passed, output);
+    });
+  });
 }
 
 for (const definition of GENERATION_4_THEMES) {
-  test(
-    `theme.json still admits the ${definition.themeId} contract-4.0.0 package (template range ^4.1.0)`,
-    { skip: compositionSkip(definition.composition) },
-    async () => {
-      await withScratchTheme(async (scratchRoot) => {
-        const theme = await readThemeJson(scratchRoot);
-        await makeContract4(theme, definition, {
-          contractVersion: '4.0.0',
-          templateRange: '^4.1.0',
-          version: '4.1.0',
-        });
-        await writeThemeJson(scratchRoot, theme);
-        const { passed, output } = await runCheckScript(
-          'check-theme-schema.mjs',
-          { env: { THEME_ROOT: scratchRoot } },
-        );
-        assert.ok(passed, output);
+  test(`theme.json still admits the ${definition.themeId} contract-4.0.0 package (template range ^4.1.0)`, async () => {
+    await withScratchTheme(async (scratchRoot) => {
+      const theme = await readThemeJson(scratchRoot);
+      await makeContract4(theme, definition, {
+        contractVersion: '4.0.0',
+        templateRange: '^4.1.0',
+        version: '4.1.0',
       });
-    },
-  );
+      await writeThemeJson(scratchRoot, theme);
+      const { passed, output } = await runCheckScript(
+        'check-theme-schema.mjs',
+        { env: { THEME_ROOT: scratchRoot } },
+      );
+      assert.ok(passed, output);
+    });
+  });
 }
 
 test('contract 4.1.0 requires template range ^4.4.0', async () => {
