@@ -28,8 +28,8 @@
   "devDependencies": {
     "@cyclonedx/cyclonedx-npm": "6.0.1",
     "@eslint/js": "10.0.1",
-    "@rathnasgala2/schemas": "3.16.0",
-    "@rathnasgala2/template": "4.4.0",
+    "@rathnasgala2/schemas": "3.69.0",
+    "@rathnasgala2/template": "4.32.0",
     "axe-core": "4.13.0",
     "eslint": "10.10.0",
     "globals": "17.12.0",

@@ -4,6 +4,12 @@ All notable changes to `@rathnasgala2/theme-tooling` are documented here.
 
 ## [Unreleased]
 
+### Changed
+
+- The exact `@rathnasgala2/schemas` and `@rathnasgala2/template` dev dependencies move
+  from 3.16.0 and 4.4.0 to 3.69.0 and 4.32.0 (the Reader composition and its
+  layouts). `package-lock.json` and `sbom.cdx.json` regenerated.
+
 ### Security
 
 - Moved to published, fixed versions so `audit` is clean at level moderate:

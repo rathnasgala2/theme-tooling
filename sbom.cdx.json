@@ -231,8 +231,8 @@
       "type": "library",
       "name": "schemas",
       "group": "@rathnasgala2",
-      "version": "3.16.0",
-      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.16.0",
+      "version": "3.69.0",
+      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.69.0",
       "licenses": [
         {
           "license": {
@@ -241,15 +241,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40rathnasgala2/schemas@3.16.0",
+      "purl": "pkg:npm/%40rathnasgala2/schemas@3.69.0",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@rathnasgala2/schemas/-/schemas-3.16.0.tgz",
+          "url": "https://registry.npmjs.org/@rathnasgala2/schemas/-/schemas-3.69.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "6cc61b196a91140e080f501c96d6505edd88c8e137f192ff14ba142b50b96cd865955f2cceab25972b11f061214e0b40458dd089d7beaa43a1278b1f750382c0"
+              "content": "263f2df5e4318352435ae2ce6482c5c87b16501bd85a41cbef60b4241d3e59548a9631dc02fd6d70e3b8165c0d72635711e513acc6e7b96ebf2af6a57845fbb1"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -270,8 +270,8 @@
       "type": "library",
       "name": "template",
       "group": "@rathnasgala2",
-      "version": "4.4.0",
-      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/template@4.4.0",
+      "version": "4.32.0",
+      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/template@4.32.0",
       "licenses": [
         {
           "license": {
@@ -280,15 +280,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40rathnasgala2/template@4.4.0",
+      "purl": "pkg:npm/%40rathnasgala2/template@4.32.0",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@rathnasgala2/template/-/template-4.4.0.tgz",
+          "url": "https://registry.npmjs.org/@rathnasgala2/template/-/template-4.32.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e07414734a499f8081e4a31d7782fe75c451314e58642b82d56f76db77704c2201eedc5e6c5e491117bbc4fa23ea64197f419a31ad326d89717e56d9aee8a373"
+              "content": "1266cdf29f266f0ba043dc9822c065b1d61a5de48c2ad4ec9102c4f63e3bc4576ef4d065deacf9716b4e91b3465d86d3c1b4669fc38bb4e292e5c49102f556e6"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1190,6 +1190,84 @@
     },
     {
       "type": "library",
+      "name": "beautiful-mermaid",
+      "version": "1.1.3",
+      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|beautiful-mermaid@1.1.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/beautiful-mermaid@1.1.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/beautiful-mermaid/-/beautiful-mermaid-1.1.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "4c8b6bb6b0321e9d6fc057c55586ae586aeaba8ba4ffa492db502add1b318a775261938370de3162b3d90fa06265153ea3998a2730cfcfd31448cbc42ddca5ca"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/beautiful-mermaid"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "entities",
+          "version": "7.0.1",
+          "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|beautiful-mermaid@1.1.3|entities@7.0.1",
+          "licenses": [
+            {
+              "license": {
+                "id": "BSD-2-Clause",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/entities@7.0.1",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/entities/-/entities-7.0.1.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "4d6ae02ce1544131fdf78614ca5d724f8bb26af6399cd0799ae7dff91b566aa3550802b8d3c6f96679db34050458b4c2a6e9bdc3a6ab4fbd22d57750e1478e3c"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/beautiful-mermaid/node_modules/entities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "jpeg-js",
       "version": "0.4.4",
       "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|jpeg-js@0.4.4",
@@ -1223,6 +1301,44 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/jpeg-js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-footnote",
+      "version": "4.0.0",
+      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|markdown-it-footnote@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/markdown-it-footnote@4.0.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/markdown-it-footnote/-/markdown-it-footnote-4.0.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "59827bbab7fe9212589770eaa1f42961f11891929b9979b0c5057c73c98efe1188860675c0e7bb4781cb14dc2ac7b4e320b6e70bdf1fbb2792b229f5f4974571"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/markdown-it-footnote"
         }
       ]
     },
@@ -1301,6 +1417,44 @@
               "value": "node_modules/markdown-it/node_modules/entities"
             }
           ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "prismjs",
+      "version": "1.30.0",
+      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|prismjs@1.30.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/prismjs@1.30.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/prismjs/-/prismjs-1.30.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "0c4bd5d99176af6ffadd5fad2bc850beb4766469f5d2cac76d7be24e572fecaa73c3c8d688d4ea6d58233b7218f11c6bace505f153cc410172b18618bf4619c7"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/prismjs"
         }
       ]
     },
@@ -3927,44 +4081,6 @@
     },
     {
       "type": "library",
-      "name": "prismjs",
-      "version": "1.30.0",
-      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|prismjs@1.30.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/prismjs@1.30.0",
-      "externalReferences": [
-        {
-          "url": "https://registry.npmjs.org/prismjs/-/prismjs-1.30.0.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "0c4bd5d99176af6ffadd5fad2bc850beb4766469f5d2cac76d7be24e572fecaa73c3c8d688d4ea6d58233b7218f11c6bace505f153cc410172b18618bf4619c7"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/prismjs"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "dependency-tree-esm",
       "group": "@11ty",
       "version": "2.0.4",
@@ -5311,6 +5427,44 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/tinyglobby"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "elkjs",
+      "version": "0.11.1",
+      "bom-ref": "@rathnasgala2/theme-tooling@0.7.0|elkjs@0.11.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/elkjs@0.11.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/elkjs/-/elkjs-0.11.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cf1c51f64fabc7992d3304ff170c8b74f0ababbc4de9ee151861c7f21034d6f5582a34c58a4ee71cec419c062dae06140754690222ef035fd4d98ada5b1c8a2a"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/elkjs"
         }
       ]
     },
@@ -13693,8 +13847,8 @@
       "dependsOn": [
         "@rathnasgala2/theme-tooling@0.7.0|@cyclonedx/cyclonedx-npm@6.0.1",
         "@rathnasgala2/theme-tooling@0.7.0|@eslint/js@10.0.1",
-        "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.16.0",
-        "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/template@4.4.0",
+        "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.69.0",
+        "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/template@4.32.0",
         "@rathnasgala2/theme-tooling@0.7.0|axe-core@4.13.0",
         "@rathnasgala2/theme-tooling@0.7.0|eslint@10.10.0",
         "@rathnasgala2/theme-tooling@0.7.0|globals@17.12.0",
@@ -13727,20 +13881,23 @@
       ]
     },
     {
-      "ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.16.0",
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.69.0",
       "dependsOn": [
         "@rathnasgala2/theme-tooling@0.7.0|ajv-formats@3.0.1",
         "@rathnasgala2/theme-tooling@0.7.0|ajv@8.20.0"
       ]
     },
     {
-      "ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/template@4.4.0",
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/template@4.32.0",
       "dependsOn": [
         "@rathnasgala2/theme-tooling@0.7.0|@11ty/eleventy-plugin-syntaxhighlight@5.0.2",
         "@rathnasgala2/theme-tooling@0.7.0|@11ty/eleventy@3.1.6",
-        "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.16.0",
+        "@rathnasgala2/theme-tooling@0.7.0|@rathnasgala2/schemas@3.69.0",
+        "@rathnasgala2/theme-tooling@0.7.0|beautiful-mermaid@1.1.3",
         "@rathnasgala2/theme-tooling@0.7.0|jpeg-js@0.4.4",
+        "@rathnasgala2/theme-tooling@0.7.0|markdown-it-footnote@4.0.0",
         "@rathnasgala2/theme-tooling@0.7.0|markdown-it@14.3.3",
+        "@rathnasgala2/theme-tooling@0.7.0|prismjs@1.30.0",
         "@rathnasgala2/theme-tooling@0.7.0|sanitize-html@2.18.2"
       ]
     },
@@ -13957,7 +14114,20 @@
       "ref": "@rathnasgala2/theme-tooling@0.7.0|@11ty/eleventy@3.1.6|moo@0.5.2"
     },
     {
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|beautiful-mermaid@1.1.3",
+      "dependsOn": [
+        "@rathnasgala2/theme-tooling@0.7.0|elkjs@0.11.1",
+        "@rathnasgala2/theme-tooling@0.7.0|beautiful-mermaid@1.1.3|entities@7.0.1"
+      ]
+    },
+    {
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|beautiful-mermaid@1.1.3|entities@7.0.1"
+    },
+    {
       "ref": "@rathnasgala2/theme-tooling@0.7.0|jpeg-js@0.4.4"
+    },
+    {
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|markdown-it-footnote@4.0.0"
     },
     {
       "ref": "@rathnasgala2/theme-tooling@0.7.0|markdown-it@14.3.3",
@@ -13972,6 +14142,9 @@
     },
     {
       "ref": "@rathnasgala2/theme-tooling@0.7.0|markdown-it@14.3.3|entities@4.5.0"
+    },
+    {
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|prismjs@1.30.0"
     },
     {
       "ref": "@rathnasgala2/theme-tooling@0.7.0|sanitize-html@2.18.2",
@@ -14320,9 +14493,6 @@
       ]
     },
     {
-      "ref": "@rathnasgala2/theme-tooling@0.7.0|prismjs@1.30.0"
-    },
-    {
       "ref": "@rathnasgala2/theme-tooling@0.7.0|@11ty/dependency-tree-esm@2.0.4",
       "dependsOn": [
         "@rathnasgala2/theme-tooling@0.7.0|@11ty/eleventy-utils@2.0.7",
@@ -14531,6 +14701,9 @@
         "@rathnasgala2/theme-tooling@0.7.0|fdir@6.5.0",
         "@rathnasgala2/theme-tooling@0.7.0|picomatch@4.0.7"
       ]
+    },
+    {
+      "ref": "@rathnasgala2/theme-tooling@0.7.0|elkjs@0.11.1"
     },
     {
       "ref": "@rathnasgala2/theme-tooling@0.7.0|argparse@2.0.1"

@@ -46,7 +46,7 @@ the rest of the job.
 
 Registry publication of this package is deliberately outside this delivery.
 Theme tooling itself is consumed through `GALA_THEME_TOOLING_DIR`; its exact
-`@rathnasgala2/schemas` 3.16.0 and `@rathnasgala2/template` 4.4.0 dev
+`@rathnasgala2/schemas` 3.69.0 and `@rathnasgala2/template` 4.32.0 dev
 dependencies are installed from the npm registry. The themes themselves are
 not dependencies: the tooling verifies the theme checkout it is pointed at.
 Explicit `GALA_SCHEMA_DIR` and `GALA_TEMPLATE_DIR` overrides remain
@@ -151,7 +151,7 @@ locally by running that case in a 30-iteration loop with zero failures).
 ## Archived contract 3 and generation-4 compositions (`tokens:check`)
 
 `schema:check` dispatches by `theme.json.contractVersion`: 3.x, 4.0.0 and
-4.1.0 documents use the installed, integrity-checked Schema 3.16.0 package by
+4.1.0 documents use the installed, integrity-checked Schema 3.69.0 package by
 default; `GALA_SCHEMA_DIR` can select an explicit development checkout. Other
 contract versions are rejected. Contract 4.1.0 is the contract of Template
 4.4.0: it requires `templateRange` `^4.4.0` and a `stylingContractDigest`
