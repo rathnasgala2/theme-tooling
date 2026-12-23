@@ -1,5 +1,5 @@
 /**
- * Workflow shape gates across all six generation-4 theme repositories. None
+ * Workflow shape gates across all seven generation-4 theme repositories. None
  * of these properties can be checked by a Node conformance script run *inside*
  * one theme's own `verify`, since the defect is in the workflow YAML itself.
  * The registry-Template gate reads all three workflows; the publish and
@@ -25,6 +25,7 @@ const THEME_NAMES = [
   'theme-flashy',
   'theme-zebra',
   'theme-editorial',
+  'theme-storybook',
 ];
 
 const WORKFLOW_NAMES = ['ci.yml', 'nightly.yml', 'release.yaml'];

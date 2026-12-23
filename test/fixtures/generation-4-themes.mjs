@@ -89,4 +89,19 @@ export const GENERATION_4_THEMES = [
       density: 'comfortable',
     },
   },
+  {
+    name: 'theme-storybook',
+    themeId: 'storybook',
+    composition: {
+      profile: 'reader',
+      homeLayout: 'library',
+      articleLayout: 'book',
+      authorLayout: 'biography',
+      listingLayout: 'library',
+      headerLayout: 'compact',
+      footerLayout: 'compact',
+      mediaRatio: 'landscape',
+      density: 'spacious',
+    },
+  },
 ];

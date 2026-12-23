@@ -31,7 +31,7 @@ const { renderPublication } = await import(
 );
 
 // The theme under test, identified by process.cwd() (this package is
-// shared across six theme repositories; see bin/cli.mjs), not by this
+// shared across seven theme repositories; see bin/cli.mjs), not by this
 // test file's own location.
 const THEME_DIRECTORY = resolveThemeRoot();
 const THEME_CONTRACT_VERSION = JSON.parse(

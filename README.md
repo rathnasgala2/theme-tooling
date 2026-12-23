@@ -1,6 +1,6 @@
 # `@rathnasgala2/theme-tooling`
 
-Shared dev/test/SBOM/release tooling for all six generation-4
+Shared dev/test/SBOM/release tooling for all seven generation-4
 `@rathnasgala2/theme-*` packages, with archived contract-3 validation.
 
 ## Why this exists
@@ -11,7 +11,7 @@ packed file list independently hardcoded in three of those scripts (and
 the stylesheet list a fourth and fifth time) — five copies to keep in
 sync by hand, guarded only by a drift test that never ran in CI (2026-09-25
 code-discipline review, THD-M6/THD-H3). This package is the single
-implementation; the six theme repositories depend on it instead of
+implementation; the seven theme repositories depend on it instead of
 carrying their own copy.
 
 ## Status: versioned, not on npm
@@ -119,7 +119,7 @@ runner's captured output). A change to this package's tooling — even a
 formatting-only one, such as the `check-package-file-set.mjs` reformat that
 fixed its Prettier drift — changes those bytes and therefore the digest
 chain every theme's committed `theme.json` was generated against. Each of
-the six theme repositories must run `digest:generate` and commit the
+the seven theme repositories must run `digest:generate` and commit the
 resulting `theme.json` after picking up a new commit of this package, or
 its own `digest:check` will fail; this is the responsibility of that
 theme's own maintenance pass, not something this repository does on the
@@ -166,7 +166,7 @@ has a type: color, paint, border, shadow, length, box, number, duration,
 easing, font-family, font-weight, keyword) and a 256-hook cap on `slotHooks`.
 Contract 4 additionally requires one complete, closed composition. The
 supported package matrix is Default/Newsletter, Amaze/Editorial,
-Flashy/Visual, Minimal/Personal, Zebra/Developer, and Editorial/Editorial;
+Flashy/Visual, Minimal/Personal, Zebra/Developer, Editorial/Editorial, and Storybook/Reader;
 cross-profile mixtures are rejected even when every individual literal is
 otherwise recognized.
 
@@ -347,7 +347,7 @@ template 4.1.0; without it `palette:check` fails.)
 ## Verify sequence
 
 This package's own `verify` begins with formatting,
-lint, the complete test suite (including the six-theme matrix, which runs
+lint, the complete test suite (including the seven-theme matrix, which runs
 for every theme checkout present next to this one),
 duplication, SBOM currency, and the expiry-bound vulnerability audit.
 

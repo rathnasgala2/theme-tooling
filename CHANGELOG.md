@@ -6,6 +6,11 @@ All notable changes to `@rathnasgala2/theme-tooling` are documented here.
 
 ### Added
 
+- The seventh generation-4 theme, Storybook with the Reader composition
+  (home and listing `library`, article `book`), is in the theme matrix, the
+  dispatcher and release-workflow shape tests and the README lists. Run
+  against schemas 3.69.0 and the template that carries the reader layouts,
+  every existing check and test passed without a code change in the scripts.
 - `contrast:check` measures `color-panel-muted` on `paint-panel` over every gradient
   stop. The pair is not skippable: a translucent muted panel text fails
   because it has no single contrast. The contract-3 fixture's muted panel
