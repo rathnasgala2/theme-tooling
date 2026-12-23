@@ -36,13 +36,21 @@
     "jscpd": "5.2.0",
     "playwright": "1.63.0",
     "postcss": "8.5.28",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "prettier": "3.9.6"
   },
   "overrides": {
-    "glob": "14.0.3",
-    "minimatch": "11.0.3",
+    "cross-spawn": "7.1.2",
+    "domutils": "4.1.0",
+    "glob": "14.0.6",
     "markdown-it": "14.3.3",
-    "sanitize-html": "2.18.1"
+    "minimatch": "11.0.8",
+    "sanitize-html": "2.18.2",
+    "semver": "7.8.6",
+    "tar": "8.0.5",
+    "ws": "8.23.1",
+    "posthtml@0.16.7": {
+      "posthtml-parser": "0.13.0"
+    }
   }
 }
